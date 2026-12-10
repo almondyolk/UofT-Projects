@@ -1,7 +1,5 @@
 # Bandgap Prediction Using Regression
 
-**University of Toronto | Machine Learning and Autonomous Experimentation**
-
 ## Overview
 Developed a Random Forest regression model to predict electronic bandgaps from material compositions using data retrieved from the Materials Project database. Investigated the minimum training dataset size required for accurate prediction.
 
