@@ -20,7 +20,7 @@ Python, Google Colab, NumPy, Pandas, Matplotlib, python-ternary, statsmodels and
 
 ## Files
 
-- **[Statistical DOE.ipynb]** — Complete experimental methodology, Python code, visualisations, and statistical analysis.
-- **[color_results.csv]** — Experimental dataset containing RYB dye compositions and corresponding eight-channel optical intensity measurements.
+- **[Statistical DOE.ipynb](./Statistical%20DOE.ipynb)** — Complete experimental methodology, Python code, visualisations, and statistical analysis.
+- **[color_results.csv](./color_results.csv)** — Experimental dataset containing RYB dye compositions and corresponding eight-channel optical intensity measurements.
 
 The notebook can be run in Google Colab using the provided dataset without requiring access to the physical experimental platform.
