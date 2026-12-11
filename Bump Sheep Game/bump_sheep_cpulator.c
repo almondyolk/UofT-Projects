@@ -2936,7 +2936,7 @@ int main(void){
     while (gameTicksElapsed < 710){
         updatePositions(1);
         draw_scene();
-        gameTicksElapsed++
+        gameTicksElapsed++;
     }
         draw_end_screen();
         wait_for_vsync();
