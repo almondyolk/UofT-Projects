@@ -9,9 +9,9 @@ Players deploy sheep into four lanes, aiming to reach the opponent's side while 
 ## Key Features
 
 - **Physics Simulation:** Implemented sheep movement and collision mechanics using conservation of linear momentum.
-- **VGA Graphics:** Developed sprite rendering, lane visualisations, spawn indicators, and end-game displays.
+- **VGA Graphics:** Developed sprite rendering, lane visualisations, spawn indicators and end-game displays.
 - **Keyboard Input:** Integrated PS/2 keyboard controls for two-player gameplay.
-- **Game Logic:** Implemented timed gameplay, sheep deployment, collision handling, and score tracking.
+- **Game Logic:** Implemented timed gameplay, sheep deployment, collision handling and score tracking.
 - **Hardware Integration:** Designed for the DE1-SoC platform and compatible with the CPUlator simulator.
 
 ## Tools & Technologies
